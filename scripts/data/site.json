@@ -1,6 +1,18 @@
 {
   "writing": [
     {
+      "title": "Kintone のフロントエンドのモニタリング基盤を Grafana Faro と社内のオンプレ環境で整備しました",
+      "englishTitle": "Building Kintone's frontend monitoring platform with Grafana Faro and on-premises infrastructure",
+      "href": "https://blog.cybozu.io/entry/2026/12/18/113000",
+      "publishedAt": "2026-12-18T11:30:00+09:00"
+    },
+    {
+      "title": "20 年以上動き続ける SQLite ベースのアプリケーションを Kubernetes に移行しています",
+      "englishTitle": "Migrating a SQLite-based application that's been running for over 20 years to Kubernetes",
+      "href": "https://blog.cybozu.io/entry/2026/08/27/090000",
+      "publishedAt": "2026-08-27T09:00:00+09:00"
+    },
+    {
       "title": "フロントエンドに広がりつつある OpenTelemetry：Browser SDK の現在地",
       "englishTitle": "OpenTelemetry is expanding to the frontend: the current state of the Browser SDK",
       "href": "https://zenn.dev/cybozu_frontend/articles/opentelemetry-browser-frontend",
@@ -194,13 +206,6 @@
       "title": "Add automated bundle size reporting on pull requests",
       "href": "https://github.com/open-telemetry/opentelemetry-browser/issues/384",
       "createdAt": "2026-08-10T01:34:01Z"
-    },
-    {
-      "kind": "PR",
-      "repo": "cybozu/renovate-config",
-      "title": "move minimumReleaseAge settings",
-      "href": "https://github.com/cybozu/renovate-config/pull/324",
-      "createdAt": "2026-07-31T08:10:16Z"
     },
     {
       "kind": "PR",
