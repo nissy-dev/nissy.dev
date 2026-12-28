@@ -201,6 +201,153 @@
   ],
   "oss": [
     {
+      "kind": "PR",
+      "repo": "cybozu/frontend-monthly",
+      "title": "chore(deps): Node.js を 26.13.1 に更新",
+      "href": "https://github.com/cybozu/frontend-monthly/pull/344",
+      "createdAt": "2026-12-10T02:19:21Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/frontend-monthly",
+      "title": "chore(deps): devDependencies を更新",
+      "href": "https://github.com/cybozu/frontend-monthly/pull/343",
+      "createdAt": "2026-12-10T02:06:17Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/frontend-monthly",
+      "title": "chore(deps): dependencies を更新",
+      "href": "https://github.com/cybozu/frontend-monthly/pull/342",
+      "createdAt": "2026-12-10T01:59:07Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/eslint-config",
+      "title": "chore(deps): update Node.js to v26.14.0 and pnpm to v12.27.0",
+      "href": "https://github.com/cybozu/eslint-config/pull/1062",
+      "createdAt": "2026-12-08T07:53:59Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/eslint-config",
+      "title": "chore(deps): update GitHub Actions",
+      "href": "https://github.com/cybozu/eslint-config/pull/1061",
+      "createdAt": "2026-12-08T07:53:54Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/eslint-config",
+      "title": "chore(deps): update devDependencies",
+      "href": "https://github.com/cybozu/eslint-config/pull/1060",
+      "createdAt": "2026-12-08T07:47:44Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/eslint-config",
+      "title": "fix(deps): update dependencies",
+      "href": "https://github.com/cybozu/eslint-config/pull/1059",
+      "createdAt": "2026-12-08T07:47:40Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/oxlint-config",
+      "title": "chore(deps): update Node.js to v26.14.0 and pnpm to v12.27.0",
+      "href": "https://github.com/cybozu/oxlint-config/pull/31",
+      "createdAt": "2026-12-08T07:31:49Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/license-manager",
+      "title": "chore(deps): update Node.js to v26.14.0 and pnpm to v12.27.0",
+      "href": "https://github.com/cybozu/license-manager/pull/114",
+      "createdAt": "2026-12-08T07:28:16Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/license-manager",
+      "title": "chore(deps): update devDependencies",
+      "href": "https://github.com/cybozu/license-manager/pull/113",
+      "createdAt": "2026-12-08T07:22:18Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/license-manager",
+      "title": "fix(deps): update dependencies",
+      "href": "https://github.com/cybozu/license-manager/pull/112",
+      "createdAt": "2026-12-08T07:22:14Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/license-manager",
+      "title": "chore(deps): update GitHub Actions",
+      "href": "https://github.com/cybozu/license-manager/pull/111",
+      "createdAt": "2026-12-08T07:22:09Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/oxlint-config",
+      "title": "chore(deps): update devDependencies",
+      "href": "https://github.com/cybozu/oxlint-config/pull/30",
+      "createdAt": "2026-12-08T07:01:18Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/oxlint-config",
+      "title": "chore(deps): update GitHub Actions",
+      "href": "https://github.com/cybozu/oxlint-config/pull/29",
+      "createdAt": "2026-12-08T07:01:13Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/oxlint-config",
+      "title": "feat: support tsrs as the type-aware linting backend",
+      "href": "https://github.com/cybozu/oxlint-config/pull/28",
+      "createdAt": "2026-12-07T02:33:20Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/license-manager",
+      "title": "chore: move mise config to .mise.toml and read pnpm from package.json",
+      "href": "https://github.com/cybozu/license-manager/pull/106",
+      "createdAt": "2026-10-22T01:59:31Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/oxlint-config",
+      "title": "chore: move mise config to .mise.toml and read pnpm from package.json",
+      "href": "https://github.com/cybozu/oxlint-config/pull/20",
+      "createdAt": "2026-10-22T01:58:17Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/license-manager",
+      "title": "ci: pin Node.js to 26.12.1 via .node-version",
+      "href": "https://github.com/cybozu/license-manager/pull/105",
+      "createdAt": "2026-10-22T01:06:53Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/oxlint-config",
+      "title": "ci: pin Node.js to 26.12.1 via .node-version",
+      "href": "https://github.com/cybozu/oxlint-config/pull/19",
+      "createdAt": "2026-10-22T01:00:35Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/oxlint-config",
+      "title": "feat: update oxlint to 1.85.0 / oxlint-tsgolint to 7.0.2003 and add react-compiler preset",
+      "href": "https://github.com/cybozu/oxlint-config/pull/13",
+      "createdAt": "2026-10-01T06:07:04Z"
+    },
+    {
+      "kind": "PR",
+      "repo": "cybozu/license-manager",
+      "title": "chore(deps): update dependencies to resolve Dependabot alerts",
+      "href": "https://github.com/cybozu/license-manager/pull/99",
+      "createdAt": "2026-09-08T05:48:43Z"
+    },
+    {
       "kind": "Issue",
       "repo": "open-telemetry/opentelemetry-browser",
       "title": "Add automated bundle size reporting on pull requests",
@@ -377,9 +524,9 @@
     },
     {
       "kind": "PR",
-      "repo": "prisma/prisma",
+      "repo": "prisma/orm",
       "title": "fix(config): use jiti to load prisma.config.ts",
-      "href": "https://github.com/prisma/prisma/pull/27075",
+      "href": "https://github.com/prisma/orm/pull/27075",
       "createdAt": "2025-05-03T09:25:39Z"
     },
     {
@@ -398,9 +545,9 @@
     },
     {
       "kind": "Issue",
-      "repo": "prisma/prisma",
+      "repo": "prisma/orm",
       "title": "Support glob patterns in schema option for prismaSchemaFolder",
-      "href": "https://github.com/prisma/prisma/issues/26989",
+      "href": "https://github.com/prisma/orm/issues/26989",
       "createdAt": "2025-04-26T15:07:30Z"
     }
   ]
