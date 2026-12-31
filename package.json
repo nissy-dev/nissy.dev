@@ -8,8 +8,7 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "deploy": "cf deploy ./public",
-    "preview": "cf previews deploy ./public"
+    "deploy": "cf deploy ./public"
   },
   "devDependencies": {
     "cf": "1.3.0"
