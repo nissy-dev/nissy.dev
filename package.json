@@ -1,4 +1,8 @@
 {
+  "name": "nissy.dev",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs"
   }
