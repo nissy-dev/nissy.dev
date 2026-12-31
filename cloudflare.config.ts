@@ -1,6 +1,4 @@
-import { defineConfig } from "cf/config";
-
-export default defineConfig({
+export default {
   worker: {
     name: "nissy-dev",
     compatibilityDate: "2026-12-22",
@@ -8,4 +6,4 @@ export default defineConfig({
       htmlHandling: "none",
     },
   },
-});
+};
